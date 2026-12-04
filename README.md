@@ -6,6 +6,10 @@ A tutoring landing page with subject filters, original study-material artwork an
 
 [![Daymark Learning website preview](preview.webp)](https://store.usmankhairdin.com/daymark-learning/)
 
+## Need the admin side?
+
+[Girova](https://store.usmankhairdin.com/templates/girova/?utm_source=github&utm_medium=referral&utm_campaign=daymark_learning_upsell) is a React dashboard template whose ten demos include an [education dashboard](https://store.usmankhairdin.com/dashboards/education/?utm_source=github&utm_medium=referral&utm_campaign=daymark_learning_upsell) for cohorts, schedules, attendance and grading.
+
 ## Get started
 
 Choose **Code > Download ZIP**, extract the repository, and open `index.html` in a modern browser. Keep `assets/` beside the HTML file. No framework install, API key or database is required.
